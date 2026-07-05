@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eduardo Ferreira Araujo | Apaixonado por Tecnologia</title>
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f8f9fa;
+        }
+
+        header {
+            background: linear-gradient(135deg, #6f99ca, #6fe2c9);
+            color: white;
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        .avatar {
+            width: 160px;
+            height: 160px;
+            border-radius: 50%;
+            border: 6px solid rgb(179, 228, 243);
+            margin-bottom: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        h1 {
+            font-size: 2.8rem;
+            margin-bottom: 10px;
+        }
+
+        .tagline {
+            font-size: 1.3rem;
+            margin-bottom: 8px;
+        }
+
+        .curso {
+            font-size: 1.15rem;
+            opacity: 0.9;
+        }
+
+        nav {
+            background: rgb(179, 222, 240);
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            display: block;
+            padding: 18px 28px;
+            color: #2c3e50;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+
+        nav a:hover {
+            background: #4a90e2;
+            color: white;
+        }
+
+        main {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 40px;
+        }
+
+        section, aside {
+            background: rgb(253, 255, 255);
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+        }
+
+        h2 {
+            color: #2c7da7;
+            margin-bottom: 20px;
+            border-bottom: 3px solid #4a90e2;
+            padding-bottom: 10px;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .skill {
+            background: #e3f2fd;
+            color: #2c7da7;
+            padding: 12px 20px;
+            border-radius: 30px;
+            font-weight: 600;
+        }
+
+        .project {
+            margin-bottom: 35px;
+            padding-bottom: 25px;
+            border-bottom: 1px solid #eee;
+        }
+
+        .project:last-child {
+            border-bottom: none;
+        }
+
+        .project h3 {
+            color: #2c7da7;
+            margin-bottom: 10px;
+        }
+
+        .project a {
+            color: #4a90e2;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .project a:hover {
+            text-decoration: underline;
+        }
+
+        aside ul {
+            list-style: none;
+        }
+
+        aside li {
+            margin-bottom: 12px;
+        }
+
+        footer {
+            background: #404549;
+            color: rgb(229, 234, 241);
+            text-align: center;
+            padding: 40px 20px;
+            margin-top: 60px;
+        }
+
+        @media (max-width: 768px) {
+            main {
+                grid-template-columns: 1fr;
+            }
+            h1 {
+                font-size: 2.3rem;
+            }
+            header {
+                padding: 60px 15px;
+            }
+            nav ul {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <img src="https://imgur.com/PY8gYDR.jpg" alt="Eduardo Ferreira Araujo" class="avatar">
+        <h1>Eduardo Ferreira Araujo</h1>
+        <p class="tagline">Apaixonado por Tecnologia</p>
+        <p class="curso">Tecnologia em Análise e Desenvolvimento de Sistemas</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#sobre">Sobre Mim</a></li>
+            <li><a href="#habilidades">Habilidades</a></li>
+            <li><a href="#projetos">Projetos</a></li>
+            <li><a href="#contato">Contato</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="sobre">
+            <h2>Sobre Mim</h2>
+            <p>Olá! Sou Eduardo Ferreira Araujo, estudante de Tecnologia em Análise e Desenvolvimento de Sistemas.</p>
+            <p>Apaixonado por tecnologia e pelo universo, aprendendo novas habilidades para construir o futuro.</p>
+        </section>
+
+        <section id="habilidades">
+            <h2>Habilidades</h2>
+            <div class="skills">
+                <span class="skill">ENGENHARIA DE SOFTWARE 2025</span>
+                <span class="skill">PROGRAMAÇÃO ORIENTADA A OBJETOS</span>
+                <span class="skill">LINGUAGEM E TÉCNICAS DE PROGRAMAÇÃO</span>
+                <span class="skill">ESTRUTURAS DE DADOS</span>
+                <span class="skill">PROGRAMAÇÃO FRONT END</span>
+            </div>
+        </section>
+
+        <section id="projetos">
+            <h2>Projetos</h2>
+            <article class="project">
+                <h3>🌟 E-commerce Moderno</h3>
+                <p>Landing Page completa para uma loja virtual com design clean e responsivo.</p>
+                <p><strong>Tecnologias:</strong> HTML, CSS, JavaScript</p>
+                <a href="#" target="_blank">Ver Projeto →</a>
+            </article>
+
+            <article class="project">
+                <h3>📊 Dashboard Financeiro</h3>
+                <p>Interface de controle financeiro pessoal com tema dark/light e gráficos.</p>
+                <p><strong>Tecnologias:</strong> HTML, CSS, JavaScript</p>
+                <a href="#" target="_blank">Ver Projeto →</a>
+            </article>
+        </section>
+    </main>
+
+    <aside>
+        <h2>Curiosidades</h2>
+        <ul>
+            <li>💻 Apaixonado por tecnologia e interfaces bonitas</li>
+            <li>📖 Sempre estudando novas ferramentas</li>
+            <li>🎵 Gosto de programar ouvindo música</li>
+            <li>🌱 Em busca da primeira oportunidade profissional</li>
+        </ul>
+
+        <h2 style="margin-top: 30px;">Conecte-se</h2>
+        <p>
+            <strong>GitHub:</strong> <a href="https://github.com/EduardoFaraujo" target="_blank">@EduardoFaraujo</a><br><br>
+            <strong>LinkedIn:</strong> <a href="#" target="_blank">Eduardo Ferreira Araujo</a><br><br>
+            <strong>Instagram:</strong> <a href="https://www.instagram.com/f.araujoeduardo/" target="_blank">@f.araujoeduardo</a>
+        </p>
+    </aside>
+
+    <footer id="contato">
+        <p><strong>Contato:</strong> edufby@hotmail.com</p>
+        <p>&copy; 2026 Eduardo Ferreira Araujo. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
